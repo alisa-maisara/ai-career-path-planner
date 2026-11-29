@@ -1,0 +1,4 @@
+customtkinter
+pillow
+google-genai
+python-dotenv
