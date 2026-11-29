@@ -11,12 +11,6 @@ A desktop app that helps IT students find out where their skills fall short for 
 - **Skill Gap Report:** combines self-rating and interview score into an overall readiness score, a readiness level and the top skill gaps.
 - **AI Learning Roadmap:** sends the gap report to Gemini 2.5 Flash (with Google Search grounding) to generate a short roadmap with learning links.
 
-## Screenshots
-
-*(Add images to the `screenshots/` folder, then link them like this.)*
-
-<!-- ![Skill assessment](screenshots/skill_assessment.png) -->
-
 ## Tech stack
 
 - Python 3.10+
